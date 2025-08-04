@@ -1,0 +1,2 @@
+# clicnic
+new project
